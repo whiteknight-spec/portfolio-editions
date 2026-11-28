@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PORTFOLIO // Keerthivasan R — Editorial Issue 2026</title>
+  <meta name="description" content="Keerthivasan R — Software Developer &amp; B.E. EEE graduate (2025) from Coimbatore. Editorial showcase covering Flutter, Dart, Python, OpenCV, SQLite, and 8 portfolio editions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="magazine-issue">
+    <!-- Top Masthead Bar -->
+    <header class="masthead-bar">
+      <div class="masthead-left">
+        <span class="issue-code">KR // ISSUE 06</span>
+        <span class="masthead-name">KEERTHIVASAN R</span>
+      </div>
+      <nav class="masthead-nav" aria-label="Magazine sections">
+        <a href="#stories">STORIES</a>
+        <a href="#dossier">EXPERIENCE</a>
+        <a href="#index">STACK</a>
+        <a href="#colophon">CONTACT</a>
+        <a href="../assets/Keerthivasan_Resume.pdf" target="_blank" rel="noopener noreferrer" download="Keerthivasan_R_Software_ATS_Resume.pdf" class="masthead-pdf">ATS PDF ↓</a>
+      </nav>
+    </header>
+
+    <!-- Layered 3D Cover Hero Stage (Inspired by Terracotta + Yellow Display Ref) -->
+    <section class="cover-hero-stage" aria-label="Editorial Portfolio Cover">
+      <div class="cover-top-line">
+        <span>VOL. VI · SOFTWARE EDITION</span>
+        <span>COIMBATORE, TAMIL NADU, INDIA</span>
+      </div>
+
+      <!-- Back Typography Layer: PORT -->
+      <div class="typo-layer layer-back" aria-hidden="true">
+        <span class="big-word">PORT</span>
+      </div>
+
+      <!-- Center Warm Studio Cutout Portrait -->
+      <div class="portrait-layer">
+        <img
+          src="../assets/portrait_alt.png"
+          alt="Keerthivasan R Editorial Portrait"
+          class="cover-portrait-img"
+        />
+      </div>
+
+      <!-- Front Typography Layer: FOLIO across lower torso -->
+      <div class="typo-layer layer-front" aria-hidden="true">
+        <span class="big-word">FOLIO</span>
+      </div>
+
+      <!-- Bottom Editorial Gradient Scrim -->
+      <div class="cover-bottom-scrim" aria-hidden="true"></div>
+
+      <!-- Editorial Bottom Blurb Left + Date Stamp Right -->
+      <div class="cover-footer-overlay">
+        <div class="editorial-manifesto">
+          <h1>SOFTWARE ENGINEERING</h1>
+          <p>
+            Turning ideas into resilient software systems — spanning offline-first Flutter apps, real-time OpenCV computer vision, and clean web architectures built for lasting clarity.
+          </p>
+          <div class="cover-cta-row">
+            <a href="../assets/Keerthivasan_Resume.pdf" target="_blank" rel="noopener noreferrer" download="Keerthivasan_R_Software_ATS_Resume.pdf" class="cover-btn primary">DOWNLOAD ATS RESUME ↓</a>
+            <a href="https://github.com/whiteknight-spec" target="_blank" rel="noopener noreferrer" class="cover-btn ghost">GITHUB ↗</a>
+          </div>
+        </div>
+        <div class="date-stamp">
+          <span>B.E. EEE ’25</span>
+          <strong>2026 EDITION</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Spread 01: All 4 Software Resume Projects -->
+    <section class="editorial-section" id="stories">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">PAGE 01 — FEATURE STORIES</span>
+          <h2>SELECTED ENGINEERING WORKS</h2>
+        </div>
+        <span class="page-marker">04 ARCHIVED BUILDS</span>
+      </div>
+
+      <div class="stories-grid">
+        <article class="story-card">
+          <div class="story-top">
+            <span class="story-num">FEATURE NO. 01</span>
+            <span class="story-domain">MOBILE CBT</span>
+          </div>
+          <h3>ExamArena CBT</h3>
+          <p>
+            Offline-first bilingual (English &amp; Tamil) competitive testing engine simulating 17 Indian exam blueprints with auto-locking sectional timers, TCS iON status palette, SQLite storage, and accuracy analytics.
+          </p>
+          <div class="story-stack">Flutter · Dart · Riverpod · SQLite · Material 3</div>
+          <div class="story-links">
+            <a href="https://github.com/whiteknight-spec/exam_arena_cbt" target="_blank" rel="noopener noreferrer" class="read-more">GitHub Repository →</a>
+          </div>
+        </article>
+
+        <article class="story-card">
+          <div class="story-top">
+            <span class="story-num">FEATURE NO. 02</span>
+            <span class="story-domain">COMPUTER VISION</span>
+          </div>
+          <h3>AI Vision Attendance System</h3>
+          <p>
+            Real-time touchless face detection and automated attendance logger built with OpenCV Haar Cascades and 2D DCT (<code>cv2.dct</code>) 64-bit Perceptual Hashing (<code>pHash</code>) with Hamming-distance duplicate guard.
+          </p>
+          <div class="story-stack">Python · OpenCV · NumPy · 64-Bit pHash</div>
+          <div class="story-links">
+            <a href="https://github.com/whiteknight-spec/ai-attendance-system" target="_blank" rel="noopener noreferrer" class="read-more">GitHub Repository →</a>
+          </div>
+        </article>
+
+        <article class="story-card">
+          <div class="story-top">
+            <span class="story-num">FEATURE NO. 03</span>
+            <span class="story-domain">ANDROID APK</span>
+          </div>
+          <h3>VibeForge</h3>
+          <p>
+            Cross-platform Android habit and fitness tracker powered by BLoC state management, GoRouter navigation, Hive offline storage, encrypted local storage, <code>fl_chart</code> visualizations, and release APK builds.
+          </p>
+          <div class="story-stack">Flutter · Dart · BLoC · GoRouter · Hive · fl_chart</div>
+          <div class="story-links">
+            <a href="https://github.com/whiteknight-spec/vibeforge" target="_blank" rel="noopener noreferrer" class="read-more">GitHub →</a>
+            <a href="https://github.com/whiteknight-spec/vibeforge/releases" target="_blank" rel="noopener noreferrer" class="read-more">APK Releases ↓</a>
+          </div>
+        </article>
+
+        <article class="story-card">
+          <div class="story-top">
+            <span class="story-num">FEATURE NO. 04</span>
+            <span class="story-domain">WEB SYSTEMS</span>
+          </div>
+          <h3>Portfolio Websites (8 Editions)</h3>
+          <p>
+            Collection of eight custom responsive developer portfolio websites spanning Signature Bento, Archival, Classic, Bold Showcase, Brutalist, Editorial Magazine, Split Designer/Coder, and Unfold Dark across GitHub Pages and Vercel.
+          </p>
+          <div class="story-stack">HTML5 · CSS3 · Tailwind CSS · JavaScript (ES6+)</div>
+          <div class="story-links">
+            <a href="https://whiteknight-spec.github.io/portfolio-editions/" target="_blank" rel="noopener noreferrer" class="read-more">Explore All 8 Sites →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Feature Spread 02: Experience & Education -->
+    <section class="editorial-section" id="dossier">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">PAGE 02 — CREDENTIALS &amp; FIELD RECORD</span>
+          <h2>EXPERIENCE &amp; EDUCATION</h2>
+        </div>
+        <span class="page-marker">2021 — 2025</span>
+      </div>
+
+      <div class="credentials-grid">
+        <article class="credential-card">
+          <div class="cred-top">
+            <span class="cred-tag">INDUSTRIAL INTERNSHIP</span>
+            <span class="cred-period">Feb 2025 – May 2025</span>
+          </div>
+          <h3>Production &amp; Quality Control Intern</h3>
+          <p class="cred-org">Ampper Controls and Automation · Coimbatore, India</p>
+          <p class="cred-body">
+            Managed end-to-end execution of an industrial hollow-block printing automation panel project — spanning panel component assembly, structured electrical wiring, point-to-point continuity checks, functional testing, and dispatch quality verification.
+          </p>
+        </article>
+
+        <article class="credential-card">
+          <div class="cred-top">
+            <span class="cred-tag">BACHELOR OF ENGINEERING</span>
+            <span class="cred-period">2021 – 2025</span>
+          </div>
+          <h3>B.E. Electrical &amp; Electronics Engineering</h3>
+          <p class="cred-org">Adithya Institute of Technology · Coimbatore, India</p>
+          <p class="cred-body">
+            Built a strong engineering foundation combining embedded systems, instrumentation, and modern software development. Core Academic Build: <strong>IoT-Based Battery Management System for Electric Vehicles</strong>. Spoken Languages: <strong>English, Tamil</strong>.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Feature Spread 03: Technical Index -->
+    <section class="editorial-section" id="index">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">PAGE 03 — TECHNICAL INDEX</span>
+          <h2>VERIFIED SOFTWARE STACK</h2>
+        </div>
+        <span class="page-marker">ATS ALIGNED</span>
+      </div>
+
+      <div class="stack-index-grid">
+        <div class="stack-column">
+          <h4>LANGUAGES</h4>
+          <p>Python · Dart · JavaScript (ES6+) · SQL · HTML5 · CSS3</p>
+        </div>
+        <div class="stack-column">
+          <h4>FRAMEWORKS &amp; LIBRARIES</h4>
+          <p>Flutter · OpenCV · NumPy · Tailwind CSS · BLoC · Riverpod</p>
+        </div>
+        <div class="stack-column">
+          <h4>DATABASES &amp; BACKEND</h4>
+          <p>SQLite · Hive · MongoDB · REST APIs · Secure Local Storage</p>
+        </div>
+        <div class="stack-column">
+          <h4>TOOLS &amp; PLATFORMS</h4>
+          <p>Git · GitHub · Android APK Builds · Vercel · GitHub Pages</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Colophon Footer -->
+    <footer class="editorial-colophon" id="colophon">
+      <div class="colophon-main">
+        <div>
+          <span class="eyebrow">COLOPHON — DIRECT DISPATCH</span>
+          <h2>Let’s Build Something Enduring.</h2>
+          <p class="colophon-sub">Coimbatore, Tamil Nadu, India · Available for Software, Flutter &amp; Python Engineering Roles.</p>
+          <div class="colophon-contacts">
+            <a href="mailto:keerthivasan.swe@gmail.com">keerthivasan.swe@gmail.com</a>
+            <span>·</span>
+            <button type="button" class="copy-btn" id="copyEmailBtn">Copy Email</button>
+          </div>
+        </div>
+
+        <div class="colophon-links">
+          <a href="https://github.com/whiteknight-spec" target="_blank" rel="noopener noreferrer" class="cover-btn ghost">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/keerthivasan-swe/" target="_blank" rel="noopener noreferrer" class="cover-btn ghost">LinkedIn ↗</a>
+          <a href="../" class="cover-btn ghost">All 8 Editions</a>
+          <a href="../assets/Keerthivasan_Resume.pdf" target="_blank" rel="noopener noreferrer" download="Keerthivasan_R_Software_ATS_Resume.pdf" class="cover-btn primary">Resume PDF ↓</a>
+        </div>
+      </div>
+
+      <div class="colophon-bottom">
+        <span>PORTFOLIO // ISSUE 06 — KEERTHIVASAN R</span>
+        <span>© 2026 KEERTHIVASAN R</span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

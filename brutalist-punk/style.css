@@ -1,0 +1,662 @@
+/* ==========================================================================
+   BRUTALIST PUNK ZINE PORTFOLIO — Portfolio #5
+   Halftone cutout portrait, red distressed stencil blocks, raw newsprint & ink.
+   ========================================================================== */
+
+:root {
+  --paper-board: #eae7df;
+  --paper-stage: #f3f1ea;
+  --ink-black: #0c0c0c;
+  --ink-muted: #2d2d2d;
+  --punk-red: #df2318;
+  --tape-yellow: #f7e633;
+  --font-display: 'Anton', Impact, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
+  --font-news: 'Special Elite', 'Times New Roman', serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-mono);
+  background: #141414;
+  color: var(--ink-black);
+  min-height: 100vh;
+  padding: clamp(12px, 2.2vw, 28px) clamp(10px, 2vw, 20px);
+  display: flex;
+  justify-content: center;
+  overflow-x: hidden;
+}
+
+.punk-poster-board {
+  width: 100%;
+  max-width: 1120px;
+  background-color: var(--paper-board);
+  background-image:
+    radial-gradient(rgba(0, 0, 0, 0.14) 0.7px, transparent 0.7px),
+    radial-gradient(rgba(0, 0, 0, 0.08) 0.7px, transparent 0.7px);
+  background-size: 22px 22px;
+  background-position: 0 0, 11px 11px;
+  border: 4px solid var(--ink-black);
+  box-shadow: 12px 12px 0 #000000;
+  padding: clamp(16px, 2.6vw, 30px);
+  position: relative;
+}
+
+/* Header Tape & Navigation */
+.poster-tape-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.tape-strip {
+  background: var(--ink-black);
+  color: #ffffff;
+  padding: 9px 14px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  border: 1px dashed rgba(255, 255, 255, 0.35);
+}
+
+.zine-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 12px;
+  border-bottom: 3px solid var(--ink-black);
+}
+
+.zine-nav a {
+  text-decoration: none;
+  color: var(--ink-black);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  border: 2px solid var(--ink-black);
+  background: var(--paper-stage);
+  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.zine-nav a:hover {
+  background: var(--ink-black);
+  color: #ffffff;
+  transform: translate(-2px, -2px);
+}
+
+.zine-nav a.zine-nav-cta {
+  background: var(--punk-red);
+  color: #ffffff;
+  box-shadow: 3px 3px 0 var(--ink-black);
+}
+
+.zine-nav a.zine-nav-cta:hover {
+  background: var(--ink-black);
+}
+
+/* Hero Zine Collage Stage */
+.collage-stage {
+  position: relative;
+  background: var(--paper-stage);
+  border: 3px solid var(--ink-black);
+  box-shadow: 7px 7px 0 var(--ink-black);
+  padding: clamp(18px, 3vw, 34px);
+  margin-bottom: 36px;
+  overflow: hidden;
+}
+
+.newspaper-clippings-bg {
+  position: absolute;
+  inset: 0;
+  padding: 18px;
+  display: flex;
+  gap: 24px;
+  font-family: var(--font-news);
+  font-size: 0.75rem;
+  line-height: 1.55;
+  color: rgba(12, 12, 12, 0.24);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.news-column {
+  flex: 1;
+  text-align: justify;
+  overflow: hidden;
+}
+
+/* Giant Distressed Crimson Word Layers */
+.crimson-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.crimson-word {
+  position: absolute;
+  font-family: var(--font-display);
+  color: var(--punk-red);
+  line-height: 0.85;
+  letter-spacing: 0.02em;
+  opacity: 0.88;
+  user-select: none;
+}
+
+.cw-top {
+  top: 10px;
+  left: -8px;
+  font-size: clamp(4.8rem, 11vw, 9.2rem);
+  transform: rotate(-5deg);
+}
+
+.cw-bottom {
+  bottom: -14px;
+  left: 16%;
+  font-size: clamp(4.2rem, 9.5vw, 8.4rem);
+  color: rgba(223, 35, 24, 0.25);
+  transform: rotate(3deg);
+}
+
+/* Ink Splatters */
+.ink-splatter-svg {
+  position: absolute;
+  width: 96px;
+  height: 96px;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0.92;
+}
+
+.sp-left {
+  top: 6%;
+  left: 36%;
+}
+
+.sp-right {
+  bottom: 8%;
+  right: 3%;
+}
+
+/* Collage Split Grid */
+.collage-grid {
+  position: relative;
+  z-index: 4;
+  display: grid;
+  grid-template-columns: 0.98fr 1.02fr;
+  gap: clamp(20px, 3vw, 34px);
+  align-items: center;
+}
+
+.portrait-collage-col {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.cutout-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.punk-halftone-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(8px 8px 0 #0c0c0c) drop-shadow(-3px -3px 0 rgba(223, 35, 24, 0.72));
+  transition: transform 0.25s ease;
+}
+
+.collage-stage:hover .punk-halftone-img {
+  transform: scale(1.015);
+}
+
+.tape-tag-name {
+  margin-top: -14px;
+  background: var(--tape-yellow);
+  color: var(--ink-black);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  letter-spacing: 0.05em;
+  padding: 5px 16px;
+  border: 3px solid var(--ink-black);
+  box-shadow: 4px 4px 0 var(--ink-black);
+  transform: rotate(-2deg);
+  z-index: 6;
+}
+
+/* Right Dossier Manifesto Card */
+.hero-dossier-card {
+  background: rgba(243, 241, 234, 0.94);
+  border: 3px solid var(--ink-black);
+  box-shadow: 7px 7px 0 var(--ink-black);
+  padding: clamp(18px, 2.4vw, 28px);
+}
+
+.dossier-stamp-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.badge-red {
+  display: inline-block;
+  background: var(--punk-red);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  letter-spacing: 0.06em;
+  padding: 3px 10px;
+  border: 2px solid var(--ink-black);
+}
+
+.badge-outline {
+  display: inline-block;
+  background: #ffffff;
+  color: var(--ink-black);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border: 2px solid var(--ink-black);
+}
+
+.hero-dossier-card h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5.2vw, 4rem);
+  line-height: 0.96;
+  letter-spacing: 0.02em;
+  margin-bottom: 14px;
+}
+
+.highlight-red {
+  color: var(--punk-red);
+  text-decoration: underline;
+  text-decoration-thickness: 4px;
+  text-underline-offset: 4px;
+}
+
+.hero-summary {
+  font-size: 0.84rem;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  margin-bottom: 16px;
+}
+
+.hero-stats-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 10px 0;
+  border-top: 2px dashed var(--ink-black);
+  border-bottom: 2px dashed var(--ink-black);
+  margin-bottom: 18px;
+  font-size: 0.72rem;
+}
+
+.hero-stats-strip strong {
+  color: var(--punk-red);
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.punk-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 9px 14px;
+  border: 2.5px solid var(--ink-black);
+  box-shadow: 4px 4px 0 var(--ink-black);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  cursor: pointer;
+}
+
+.punk-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--ink-black);
+}
+
+.btn-red {
+  background: var(--punk-red);
+  color: #ffffff;
+}
+
+.btn-black {
+  background: var(--ink-black);
+  color: #ffffff;
+}
+
+.btn-paper {
+  background: var(--paper-stage);
+  color: var(--ink-black);
+}
+
+/* Content Sections */
+.zine-section {
+  margin-bottom: 36px;
+}
+
+.section-header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.section-title-tape {
+  background: var(--ink-black);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+  letter-spacing: 0.05em;
+  padding: 7px 16px;
+  transform: rotate(-0.6deg);
+  box-shadow: 4px 4px 0 var(--punk-red);
+}
+
+.section-index {
+  font-size: 0.74rem;
+  font-weight: 700;
+  background: #ffffff;
+  padding: 4px 10px;
+  border: 2px solid var(--ink-black);
+}
+
+/* 2x2 Verified Projects Grid */
+.punk-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.punk-card {
+  background: var(--paper-stage);
+  border: 3px solid var(--ink-black);
+  box-shadow: 6px 6px 0 var(--ink-black);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.punk-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0 var(--punk-red);
+}
+
+.punk-card-header,
+.log-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.stamp-pill {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  background: var(--ink-black);
+  color: #ffffff;
+  padding: 3px 9px;
+}
+
+.red-pill {
+  background: var(--punk-red);
+}
+
+.mono-code {
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.punk-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  letter-spacing: 0.02em;
+}
+
+.punk-card p {
+  font-size: 0.8rem;
+  line-height: 1.58;
+  color: var(--ink-muted);
+}
+
+.punk-card p code {
+  font-size: 0.76rem;
+  background: rgba(0, 0, 0, 0.07);
+  padding: 1px 4px;
+}
+
+.punk-tags {
+  margin-top: auto;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--punk-red);
+  letter-spacing: 0.03em;
+}
+
+.punk-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-top: 2px dashed var(--ink-black);
+  padding-top: 10px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.punk-link {
+  color: var(--punk-red);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.punk-link:hover {
+  background: var(--ink-black);
+  color: #ffffff;
+  padding: 2px 5px;
+}
+
+/* Internship & Degree Grid */
+.logs-grid,
+.arsenal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.log-card,
+.arsenal-cell {
+  background: var(--paper-stage);
+  border: 3px solid var(--ink-black);
+  box-shadow: 6px 6px 0 var(--ink-black);
+  padding: 18px 20px;
+}
+
+.log-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  margin: 10px 0 4px;
+}
+
+.log-org {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--punk-red);
+  margin-bottom: 10px;
+}
+
+.log-desc {
+  font-size: 0.79rem;
+  line-height: 1.6;
+  color: var(--ink-muted);
+}
+
+.cell-label {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  letter-spacing: 0.05em;
+  background: var(--ink-black);
+  color: #ffffff;
+  padding: 2px 9px;
+  margin-bottom: 10px;
+}
+
+.arsenal-cell p {
+  font-size: 0.82rem;
+  line-height: 1.6;
+  font-weight: 700;
+}
+
+/* Signal Footer Block */
+.punk-footer-block {
+  background: var(--ink-black);
+  color: #ffffff;
+  border: 3px solid var(--ink-black);
+  padding: clamp(20px, 3vw, 28px);
+}
+
+.signal-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-bottom: 20px;
+  border-bottom: 2px dashed rgba(255, 255, 255, 0.3);
+}
+
+.signal-copy h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3.2vw, 2.2rem);
+  letter-spacing: 0.03em;
+  margin: 10px 0 6px;
+}
+
+.signal-copy p {
+  font-size: 0.78rem;
+  color: #d4d4d8;
+  margin-bottom: 10px;
+}
+
+.signal-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  font-size: 0.78rem;
+}
+
+.signal-contacts a {
+  color: var(--tape-yellow);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.signal-contacts a:hover {
+  text-decoration: underline;
+}
+
+.copy-email-btn {
+  background: transparent;
+  color: #ffffff;
+  border: 1.5px solid #ffffff;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  cursor: pointer;
+}
+
+.signal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.signal-links .punk-btn {
+  box-shadow: 3px 3px 0 #ffffff;
+}
+
+.punk-bottom-strip {
+  padding-top: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.footer-notice {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+/* Mobile & Tablet Responsive */
+@media (max-width: 880px) {
+  .collage-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cutout-wrap {
+    max-width: 340px;
+  }
+
+  .punk-cards-grid,
+  .logs-grid,
+  .arsenal-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .col-hide-sm {
+    display: none;
+  }
+
+  .zine-nav {
+    justify-content: flex-start;
+  }
+
+  .cw-top {
+    font-size: 4rem;
+  }
+}

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keerthivasan R — Bold Interactive Showcase</title>
+  <meta name="description" content="Keerthivasan R — Software Developer &amp; B.E. EEE graduate (2025) from Coimbatore. Flutter, Dart, Python, OpenCV, SQLite, and 8 responsive portfolio editions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient blurred monochrome aura matching reference frame -->
+  <div class="ambient-aura" aria-hidden="true"></div>
+
+  <main class="showcase-shell">
+    <div class="showcase-frame">
+      <!-- Top-Left Folded Corner Trigger ("About Me ↘") -->
+      <button type="button" class="corner-about-btn" id="openAboutDrawer" aria-haspopup="dialog" aria-controls="aboutDrawer">
+        <span>About<br>Me <em>↘</em></span>
+      </button>
+
+      <!-- Left Stage: Studio Monochrome Portrait + Sweep Fade + Display Typography -->
+      <section class="portrait-stage" aria-label="Portrait and Introduction">
+        <div class="stage-spotlight" aria-hidden="true"></div>
+        <img
+          src="../assets/portrait_alt.png"
+          alt="Keerthivasan R Monochrome Portrait"
+          class="hero-photo"
+        />
+        <div class="stage-vignette" aria-hidden="true"></div>
+
+        <!-- Hero Display Name inside stage so desktop & mobile frame cleanly -->
+        <div class="hero-overlay-name" aria-label="Keerthivasan R — Software Developer">
+          <p class="hero-eyebrow">SOFTWARE DEVELOPER &amp; B.E. EEE ’25</p>
+          <h1>
+            <span class="name-line-1">Keerthivasan</span>
+            <span class="name-line-2">R.</span>
+          </h1>
+        </div>
+
+        <!-- Bottom-Left Availability & Center Location Metadata -->
+        <div class="stage-bottom-meta">
+          <div class="meta-block">
+            <span class="meta-label">AVAILABILITY</span>
+            <span class="meta-value">
+              <span class="status-dot" aria-hidden="true"></span>
+              Open to Work · SWE / Flutter / Python
+            </span>
+          </div>
+          <div class="meta-block meta-location">
+            <span class="meta-label">LOCATION</span>
+            <span class="meta-value">Coimbatore, Tamil Nadu, India</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Stage: Smoked Carbon Panel with Works (04) + Floating Cards -->
+      <aside class="works-panel" aria-label="Featured Works and Interactive Preview">
+        <header class="works-header">
+          <h2>Works <sup>(04)</sup></h2>
+          <div class="partner-chips" aria-label="Core Technologies">
+            <span>FLUTTER</span>
+            <span>PYTHON</span>
+            <span>OPENCV</span>
+            <span>SQLITE</span>
+          </div>
+        </header>
+
+        <ul class="works-list" id="worksList" role="tablist" aria-label="Select work category">
+          <li class="work-row" role="tab" tabindex="0" aria-selected="false" data-key="examarena">
+            <div class="row-default">
+              <span class="row-title">ExamArena CBT · Flutter</span>
+              <span class="row-meta">17 EXAMS</span>
+            </div>
+            <div class="row-ribbon" aria-hidden="true">
+              <div class="ribbon-track">ExamArena CBT → ExamArena CBT → ExamArena CBT → ExamArena CBT →</div>
+              <span class="row-meta-active">01</span>
+            </div>
+          </li>
+
+          <li class="work-row" role="tab" tabindex="0" aria-selected="false" data-key="vision">
+            <div class="row-default">
+              <span class="row-title">AI Vision Attendance · OpenCV</span>
+              <span class="row-meta">64-BIT pHASH</span>
+            </div>
+            <div class="row-ribbon" aria-hidden="true">
+              <div class="ribbon-track">AI Vision Attendance → Python + OpenCV → 64-Bit pHash → AI Vision →</div>
+              <span class="row-meta-active">02</span>
+            </div>
+          </li>
+
+          <li class="work-row is-active" role="tab" tabindex="0" aria-selected="true" data-key="vibeforge">
+            <div class="row-default">
+              <span class="row-title">VibeForge · Android Habit App</span>
+              <span class="row-meta">BLoC + HIVE</span>
+            </div>
+            <div class="row-ribbon" aria-hidden="true">
+              <div class="ribbon-track">VibeForge App → VibeForge App → VibeForge App → VibeForge App →</div>
+              <span class="row-meta-active">03</span>
+            </div>
+          </li>
+
+          <li class="work-row" role="tab" tabindex="0" aria-selected="false" data-key="editions">
+            <div class="row-default">
+              <span class="row-title">Portfolio Websites Collection</span>
+              <span class="row-meta">08 EDITIONS</span>
+            </div>
+            <div class="row-ribbon" aria-hidden="true">
+              <div class="ribbon-track">Portfolio Editions → HTML5 · CSS3 · Tailwind · JS → 8 Live Sites →</div>
+              <span class="row-meta-active">04</span>
+            </div>
+          </li>
+
+          <li class="work-row" role="tab" tabindex="0" aria-selected="false" data-key="ampper">
+            <div class="row-default">
+              <span class="row-title">Ampper Controls &amp; Automation QA</span>
+              <span class="row-meta">INTERNSHIP</span>
+            </div>
+            <div class="row-ribbon" aria-hidden="true">
+              <div class="ribbon-track">Ampper Controls QA → Feb 2025 – May 2025 → Coimbatore →</div>
+              <span class="row-meta-active">EXP</span>
+            </div>
+          </li>
+        </ul>
+
+        <!-- Interactive 3-Card Mockup Cluster + Active Project Summary Bar -->
+        <div class="preview-stage" id="previewStage">
+          <div class="floating-cards" id="floatingCards">
+            <article class="ui-card card-left" id="cardLeft">
+              <span class="card-kicker" id="cardLeftKicker">ARCHITECTURE</span>
+              <h4 id="cardLeftTitle">BLoC &amp; GoRouter</h4>
+              <p id="cardLeftBody">Clean state transitions across offline workout &amp; habit flows.</p>
+              <span class="card-pill" id="cardLeftTag">Flutter · Dart</span>
+            </article>
+            <article class="ui-card card-center" id="cardCenter">
+              <span class="card-kicker" id="cardCenterKicker">FLAGSHIP BUILD</span>
+              <h4 id="cardCenterTitle">VibeForge</h4>
+              <p id="cardCenterBody">Hive offline DB, secure storage, and fl_chart streak trends.</p>
+              <span class="card-pill pill-hot" id="cardCenterTag">Signed Android APK</span>
+            </article>
+            <article class="ui-card card-right" id="cardRight">
+              <span class="card-kicker" id="cardRightKicker">STORAGE &amp; UI</span>
+              <h4 id="cardRightTitle">Offline First</h4>
+              <p id="cardRightBody">Zero server lock-in with encrypted local persistence.</p>
+              <span class="card-pill" id="cardRightTag">Releases Live</span>
+            </article>
+          </div>
+
+          <div class="active-inspector-bar" id="activeInspectorBar">
+            <div class="inspector-copy">
+              <span class="inspector-badge" id="inspectorBadge">FLUTTER · DART · BLoC · HIVE</span>
+              <p id="inspectorDesc">Cross-platform Android habit and fitness tracker with offline persistence and release APK downloads.</p>
+            </div>
+            <div class="inspector-actions">
+              <button type="button" class="inspector-btn secondary" id="openWorkModalBtn">Specs</button>
+              <a href="https://github.com/whiteknight-spec/vibeforge" target="_blank" rel="noopener noreferrer" class="inspector-btn primary" id="inspectorLiveLink">GitHub ↗</a>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Bottom-Right Floating Circle Cluster (Matching Reference Cluster) -->
+      <div class="floating-action-cluster" aria-label="Direct Contact and Links">
+        <a href="https://github.com/whiteknight-spec" target="_blank" rel="noopener noreferrer" class="circle-btn pos-gh" title="GitHub — whiteknight-spec" aria-label="GitHub">GH</a>
+        <a href="https://www.linkedin.com/in/keerthivasan-swe/" target="_blank" rel="noopener noreferrer" class="circle-btn pos-in" title="LinkedIn — keerthivasan-swe" aria-label="LinkedIn">in</a>
+        <a href="mailto:keerthivasan.swe@gmail.com" class="circle-btn pos-mail" title="Email — keerthivasan.swe@gmail.com" aria-label="Email">✉</a>
+        <a href="../assets/Keerthivasan_Resume.pdf" target="_blank" rel="noopener noreferrer" download="Keerthivasan_R_Software_ATS_Resume.pdf" class="circle-btn pos-cv" title="Download Software ATS Resume PDF" aria-label="Resume PDF">CV</a>
+        <button type="button" class="circle-cta" id="openContactBtn" aria-haspopup="dialog" aria-controls="aboutDrawer">
+          <span>Book a<br>Call <em>↗</em></span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- About Me / Full Resume & Contact Drawer Modal -->
+  <div class="drawer-backdrop" id="aboutDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerHeading" hidden>
+    <div class="drawer-dialog">
+      <header class="drawer-head">
+        <div>
+          <span class="drawer-kicker">VERIFIED SOFTWARE RESUME · PORTFOLIO #4</span>
+          <h3 id="drawerHeading">Keerthivasan R — Profile &amp; Credentials</h3>
+        </div>
+        <button type="button" class="drawer-close" id="closeDrawerBtn" aria-label="Close drawer">✕</button>
+      </header>
+
+      <div class="drawer-grid">
+        <section class="drawer-card">
+          <h4>Contact &amp; Quick Links</h4>
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:keerthivasan.swe@gmail.com">keerthivasan.swe@gmail.com</a></li>
+            <li><span>Location</span><strong>Coimbatore, Tamil Nadu, India</strong></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/keerthivasan-swe/" target="_blank" rel="noopener noreferrer">linkedin.com/in/keerthivasan-swe</a></li>
+            <li><span>GitHub</span><a href="https://github.com/whiteknight-spec" target="_blank" rel="noopener noreferrer">github.com/whiteknight-spec</a></li>
+            <li><span>Editions</span><a href="https://whiteknight-spec.github.io/portfolio-editions/" target="_blank" rel="noopener noreferrer">All 8 Portfolio Editions ↗</a></li>
+          </ul>
+          <div class="drawer-cta-row">
+            <a href="../assets/Keerthivasan_Resume.pdf" target="_blank" rel="noopener noreferrer" download="Keerthivasan_R_Software_ATS_Resume.pdf" class="drawer-primary-btn">Download Software Resume PDF ↓</a>
+            <button type="button" class="drawer-secondary-btn" id="copyEmailBtn">Copy Email</button>
+          </div>
+        </section>
+
+        <section class="drawer-card">
+          <h4>Experience &amp; Education</h4>
+          <div class="timeline-entry">
+            <div class="entry-top">
+              <strong>Production &amp; Quality Control Intern</strong>
+              <span>Feb 2025 – May 2025</span>
+            </div>
+            <p class="entry-org">Ampper Controls and Automation, Coimbatore</p>
+            <p class="entry-desc">Managed end-to-end execution of an industrial hollow-block printing automation panel project across assembly, wiring, continuity verification, functional testing, and dispatch QA.</p>
+          </div>
+          <div class="timeline-entry">
+            <div class="entry-top">
+              <strong>B.E. Electrical &amp; Electronics Engineering</strong>
+              <span>2021 – 2025</span>
+            </div>
+            <p class="entry-org">Adithya Institute of Technology, Coimbatore</p>
+            <p class="entry-desc">Languages spoken: English, Tamil · Core Academic Build: IoT-Based Battery Management System for Electric Vehicles.</p>
+          </div>
+        </section>
+
+        <section class="drawer-card drawer-wide">
+          <h4>Technical Skills (Software Resume Verified)</h4>
+          <div class="skill-groups">
+            <div><span class="sg-label">Languages</span><p>Python · Dart · JavaScript (ES6+) · SQL · HTML5 · CSS3</p></div>
+            <div><span class="sg-label">Frameworks</span><p>Flutter · OpenCV · NumPy · Tailwind CSS · BLoC · Riverpod</p></div>
+            <div><span class="sg-label">Data &amp; APIs</span><p>SQLite · Hive · MongoDB · REST APIs · Secure Local Storage</p></div>
+            <div><span class="sg-label">Tools &amp; Deploy</span><p>Git · GitHub · Android APK Builds · Vercel · GitHub Pages</p></div>
+          </div>
+        </section>
+
+        <section class="drawer-card drawer-wide">
+          <h4>All 4 Verified Software Projects</h4>
+          <div class="modal-projects-grid">
+            <a href="https://github.com/whiteknight-spec/exam_arena_cbt" target="_blank" rel="noopener noreferrer" class="mp-item">
+              <strong>ExamArena CBT</strong>
+              <span>Flutter · Dart · Riverpod · SQLite · Material 3</span>
+              <p>Offline-first bilingual (EN &amp; தமிழ்) exam simulator covering 17 Indian exam blueprints with auto-locking sectional timers and TCS iON palette.</p>
+            </a>
+            <a href="https://github.com/whiteknight-spec/ai-attendance-system" target="_blank" rel="noopener noreferrer" class="mp-item">
+              <strong>AI Vision Attendance System</strong>
+              <span>Python · OpenCV · NumPy · 64-bit pHash</span>
+              <p>Touchless face detection &amp; logging using Haar Cascades and 2D DCT perceptual hashing with Hamming-distance duplicate prevention.</p>
+            </a>
+            <a href="https://github.com/whiteknight-spec/vibeforge/releases" target="_blank" rel="noopener noreferrer" class="mp-item">
+              <strong>VibeForge (Releases Live)</strong>
+              <span>Flutter · Dart · BLoC · GoRouter · Hive · fl_chart</span>
+              <p>Cross-platform Android habit and fitness tracker with encrypted local storage, progress analytics, and signed release APK builds.</p>
+            </a>
+            <a href="https://whiteknight-spec.github.io/portfolio-editions/" target="_blank" rel="noopener noreferrer" class="mp-item">
+              <strong>Portfolio Websites (8 Editions)</strong>
+              <span>HTML5 · CSS3 · Tailwind CSS · JavaScript (ES6+)</span>
+              <p>Eight tailored developer portfolio systems deployed across GitHub Pages and Vercel, each backed by consistent verified credentials.</p>
+            </a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

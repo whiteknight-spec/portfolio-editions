@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unfold. — Keerthivasan R | Software Developer</title>
+  <meta name="description" content="Keerthivasan R — Software Developer &amp; B.E. EEE graduate (2025) based in Coimbatore, India. Offline-first Flutter apps, OpenCV computer vision, and responsive web systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Symmetrical Minimal Studio Header -->
+  <header class="unfold-header">
+    <div class="header-container">
+      <nav class="nav-links left-nav" aria-label="Left primary navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+      </nav>
+
+      <a href="#home" class="brand-logo" aria-label="Unfold Studio — Keerthivasan R">
+        Unfold<span>.</span>
+      </a>
+
+      <nav class="nav-links right-nav" aria-label="Right primary navigation">
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="../assets/Keerthivasan_Resume.pdf" target="_blank" rel="noopener noreferrer" download="Keerthivasan_R_Software_ATS_Resume.pdf" class="nav-pdf">Resume ↓</a>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNavDrawer" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav-drawer" id="mobileNavDrawer" hidden aria-label="Mobile navigation">
+      <a href="#home">Home</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About &amp; Degree</a>
+      <a href="#experience">Internship</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a href="../assets/Keerthivasan_Resume.pdf" target="_blank" rel="noopener noreferrer" download="Keerthivasan_R_Software_ATS_Resume.pdf" class="drawer-pdf">Download ATS Resume ↓</a>
+    </nav>
+  </header>
+
+  <!-- Chiaroscuro Studio Hero -->
+  <section class="unfold-hero" id="home">
+    <div class="hero-stage">
+      <div class="portrait-container">
+        <img
+          src="assets/portrait_chiaroscuro.png"
+          alt="Keerthivasan R Monochrome Chiaroscuro Portrait"
+          class="portrait-image"
+        />
+      </div>
+
+      <div class="hero-content">
+        <h1 class="hero-brand-name">Unfold<span class="red-dot">.</span></h1>
+        <h2 class="hero-tagline">
+          I’m Keerthivasan R — Software Developer &amp;<br />
+          B.E. EEE ’25 Graduate Based In Coimbatore, India
+        </h2>
+
+        <a href="#portfolio" class="scroll-indicator" aria-label="Scroll to Portfolio">
+          <div class="mouse-icon">
+            <div class="wheel"></div>
+          </div>
+          <span class="scroll-text">SCROLL</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section with Subtle Monochrome Architecture Cards -->
+  <section class="studio-section" id="portfolio">
+    <div class="section-container">
+      <div class="section-header-row">
+        <div>
+          <span class="section-kicker">01 / SELECTED WORKS</span>
+          <h3 class="section-heading">Portfolio</h3>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects">
+          <button type="button" class="filter-btn is-active" data-filter="all">All (04)</button>
+          <button type="button" class="filter-btn" data-filter="flutter">Flutter (02)</button>
+          <button type="button" class="filter-btn" data-filter="vision">Python AI (01)</button>
+          <button type="button" class="filter-btn" data-filter="web">Web (01)</button>
+        </div>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+        <article class="portfolio-card" data-category="flutter">
+          <div class="card-visual">
+            <div class="visual-meta">
+              <span class="visual-index">01</span>
+              <span class="visual-tag">FLUTTER · OFFLINE CBT</span>
+            </div>
+            <div class="visual-headline">17 Indian Exam Blueprints · EN / தமிழ்</div>
+          </div>
+          <div class="card-info">
+            <h4>ExamArena CBT</h4>
+            <p>Offline-first bilingual competitive exam simulator featuring auto-locking sectional timers, TCS iON-style status palette, SQLite storage, and accuracy analytics.</p>
+            <div class="card-stack">Flutter · Dart · Riverpod · SQLite · Material 3</div>
+            <div class="card-links">
+              <a href="https://github.com/whiteknight-spec/exam_arena_cbt" target="_blank" rel="noopener noreferrer" class="card-link">GitHub Repository ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-category="vision">
+          <div class="card-visual">
+            <div class="visual-meta">
+              <span class="visual-index">02</span>
+              <span class="visual-tag">PYTHON · OPENCV VISION</span>
+            </div>
+            <div class="visual-headline">Haar Cascades · 2D DCT 64-Bit pHash</div>
+          </div>
+          <div class="card-info">
+            <h4>AI Vision Attendance System</h4>
+            <p>Touchless real-time face detection and automated attendance pipeline engineered with OpenCV Haar Cascades and 2D DCT (<code>cv2.dct</code>) perceptual hashing with Hamming duplicate protection.</p>
+            <div class="card-stack">Python · OpenCV · NumPy · 64-Bit pHash</div>
+            <div class="card-links">
+              <a href="https://github.com/whiteknight-spec/ai-attendance-system" target="_blank" rel="noopener noreferrer" class="card-link">GitHub Repository ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-category="flutter">
+          <div class="card-visual">
+            <div class="visual-meta">
+              <span class="visual-index">03</span>
+              <span class="visual-tag">ANDROID APK · BLoC</span>
+            </div>
+            <div class="visual-headline">BLoC · GoRouter · Hive · fl_chart</div>
+          </div>
+          <div class="card-info">
+            <h4>VibeForge</h4>
+            <p>Cross-platform Android habit and fitness tracker powered by BLoC state management, GoRouter navigation, Hive offline storage, encrypted local storage, and signed release APK builds.</p>
+            <div class="card-stack">Flutter · Dart · BLoC · GoRouter · Hive · fl_chart</div>
+            <div class="card-links">
+              <a href="https://github.com/whiteknight-spec/vibeforge" target="_blank" rel="noopener noreferrer" class="card-link">GitHub ↗</a>
+              <a href="https://github.com/whiteknight-spec/vibeforge/releases" target="_blank" rel="noopener noreferrer" class="card-link">APK Releases ↓</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-category="web">
+          <div class="card-visual">
+            <div class="visual-meta">
+              <span class="visual-index">04</span>
+              <span class="visual-tag">WEB SYSTEMS · 8 EDITIONS</span>
+            </div>
+            <div class="visual-headline">Bento · Archival · Classic · Unfold Dark</div>
+          </div>
+          <div class="card-info">
+            <h4>Portfolio Websites (8 Editions)</h4>
+            <p>Collection of eight distinct responsive developer portfolio systems deployed across GitHub Pages and Vercel, engineered for visual craft and verified resume consistency.</p>
+            <div class="card-stack">HTML5 · CSS3 · Tailwind CSS · JavaScript (ES6+)</div>
+            <div class="card-links">
+              <a href="https://whiteknight-spec.github.io/portfolio-editions/" target="_blank" rel="noopener noreferrer" class="card-link">Explore Live Editions ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Industrial Experience Section -->
+  <section class="studio-section studio-alt" id="about">
+    <div class="section-container">
+      <div class="section-header-row">
+        <div>
+          <span class="section-kicker">02 / BACKGROUND &amp; PRACTICE</span>
+          <h3 class="section-heading">About &amp; Experience</h3>
+        </div>
+        <a href="../assets/Keerthivasan_Resume.pdf" target="_blank" rel="noopener noreferrer" download="Keerthivasan_R_Software_ATS_Resume.pdf" class="studio-btn-light">Download ATS Resume PDF ↓</a>
+      </div>
+
+      <div class="dual-studio-grid" id="experience">
+        <article class="studio-panel">
+          <span class="panel-period">2021 – 2025 · COIMBATORE, INDIA</span>
+          <h4>B.E. Electrical &amp; Electronics Engineering</h4>
+          <p class="panel-org">Adithya Institute of Technology, Coimbatore</p>
+          <p class="panel-copy">
+            Graduated in Engineering with hands-on strength across embedded diagnostics, hardware instrumentation, and modern offline-first application development. Core Academic Project: <strong>IoT-Based Battery Management System for Electric Vehicles</strong>. Spoken Languages: <strong>English, Tamil</strong>.
+          </p>
+        </article>
+
+        <article class="studio-panel">
+          <span class="panel-period">FEB 2025 – MAY 2025 · INDUSTRIAL INTERNSHIP</span>
+          <h4>Production &amp; Quality Control Intern</h4>
+          <p class="panel-org">Ampper Controls and Automation, Coimbatore</p>
+          <p class="panel-copy">
+            Managed end-to-end execution of an industrial hollow-block printing automation panel project — handling panel component assembly, structured wiring, point-to-point continuity checks, functional testing, and final dispatch quality sign-off.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Matrix -->
+  <section class="studio-section" id="skills">
+    <div class="section-container">
+      <div class="section-header-row">
+        <div>
+          <span class="section-kicker">03 / CAPABILITIES</span>
+          <h3 class="section-heading">Verified Technical Stack</h3>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-panel">
+          <h4>Languages</h4>
+          <p>Python · Dart · JavaScript (ES6+) · SQL · HTML5 · CSS3</p>
+        </div>
+        <div class="skill-panel">
+          <h4>Frameworks &amp; Libraries</h4>
+          <p>Flutter · OpenCV · NumPy · Tailwind CSS · BLoC · Riverpod</p>
+        </div>
+        <div class="skill-panel">
+          <h4>Databases &amp; Backend</h4>
+          <p>SQLite · Hive · MongoDB · REST APIs · Secure Local Storage</p>
+        </div>
+        <div class="skill-panel">
+          <h4>Tools &amp; Platforms</h4>
+          <p>Git · GitHub · Android APK Builds · Vercel · GitHub Pages</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimal Luxury Contact Footer -->
+  <footer class="unfold-footer" id="contact">
+    <div class="section-container footer-grid">
+      <div class="footer-left">
+        <span class="section-kicker">04 / DIRECT DISPATCH</span>
+        <h3>Let’s Build Something Enduring<span class="red-dot">.</span></h3>
+        <p class="footer-location">Coimbatore, Tamil Nadu, India · Open to Software, Flutter &amp; Python Engineering Roles.</p>
+        <div class="footer-contacts">
+          <a href="mailto:keerthivasan.swe@gmail.com">keerthivasan.swe@gmail.com</a>
+          <span>·</span>
+          <button type="button" class="copy-email-btn" id="copyEmailBtn">Copy Email</button>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/whiteknight-spec" target="_blank" rel="noopener noreferrer" class="footer-pill">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/keerthivasan-swe/" target="_blank" rel="noopener noreferrer" class="footer-pill">LinkedIn ↗</a>
+        <a href="../" class="footer-pill">All 8 Editions</a>
+        <a href="../assets/Keerthivasan_Resume.pdf" target="_blank" rel="noopener noreferrer" download="Keerthivasan_R_Software_ATS_Resume.pdf" class="studio-btn-light">ATS Resume ↓</a>
+      </div>
+    </div>
+
+    <div class="section-container footer-bottom">
+      <span>Unfold<span class="red-dot">.</span> — Keerthivasan R</span>
+      <span>© 2026 Keerthivasan R · All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
